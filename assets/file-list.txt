@@ -500,3 +500,7 @@
 2026-12-04_scored.jsonl
 2026-12-04_selected.jsonl
 2026-12-04_selected_AI_enhanced_Chinese.jsonl
+2026-12-05.jsonl
+2026-12-05_scored.jsonl
+2026-12-05_selected.jsonl
+2026-12-05_selected_AI_enhanced_Chinese.jsonl
